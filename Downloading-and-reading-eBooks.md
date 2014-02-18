@@ -3,8 +3,7 @@ Any app that is compatible with Adobe Digital Editions is needed for downloading
 ## For desktops or laptops:</h4>
 [Adobe Digital Editions](http://www.adobe.com/products/digital-editions/download.html)
 
-Logo
-
+(ADE Logo)
 <img src="http://d3qcb5osaw6g5.cloudfront.net/a/web/i/160x41_Get_Adobe_Digital_Editions.png" title="Get Adobe Digital Editions" alt="Adobe Digital Editions download button" />
 
 ## For mobile devices:
