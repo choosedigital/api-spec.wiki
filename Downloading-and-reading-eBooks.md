@@ -1,4 +1,4 @@
-Any app that is compatible with Adobe Digital Editions is needed for downloading and reading. You can also sync your book from your computer to your tablet (up to 6 different devices). These apps are free and tested:
+Any app that is compatible with Adobe Digital Editions is needed for downloading and reading. You can also sync your book from your computer to your tablet (up to 6 different devices). The apps here are free and tested:
 
 ## For desktops or laptops:</h4>
 [Adobe Digital Editions](http://www.adobe.com/products/digital-editions/download.html)
@@ -14,4 +14,4 @@ Logo
 
 [ODM - Android](https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole&hl=en)
 
-A compatible reading app is needed to begin your download. There are other apps compatible Adobe Digital Editions. 
+ 
