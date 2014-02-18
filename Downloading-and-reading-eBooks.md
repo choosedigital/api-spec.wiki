@@ -9,8 +9,8 @@ Any app that is compatible with Adobe Digital Editions is needed for downloading
 ## For mobile devices:
 [OverDrive Media Console - general](http://www.overdrive.com/Software/omc/)
 
-[ODM - iPad, iPod Touch, iPhone](https://itunes.apple.com/us/app/overdrive-media-console-library/id366869252?mt=8&uo=4)
+[ODM - iTunes App Store](https://itunes.apple.com/us/app/overdrive-media-console-library/id366869252?mt=8&uo=4)
 
-[ODM - Android](https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole&hl=en)
+[ODM - Android Play Store](https://play.google.com/store/apps/details?id=com.overdrive.mobile.android.mediaconsole&hl=en)
 
  
