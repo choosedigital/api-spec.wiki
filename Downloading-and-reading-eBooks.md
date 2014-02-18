@@ -1,4 +1,3 @@
-# Downloading and reading eBooks</h2>
 Any app that is compatible with Adobe Digital Editions is needed for downloading and reading. You can also sync your book from your computer to your tablet (up to 6 different devices). These apps are free and tested:
 
 ## For desktops or laptops:</h4>
