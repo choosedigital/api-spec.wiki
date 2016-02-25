@@ -19,7 +19,7 @@ These curated lists are regularly updated:
 /audiobook/list/top/us?subject=Nonfiction
 /audiobook/list/top/us?subject=Science%20Fiction
 
-#Latest by subject
+##Latest by subject
 To request the latest (non-curated) list of books for a given subject, use the 'latest' method:
 
 /ebook/list/latest/us?subject=Travel
