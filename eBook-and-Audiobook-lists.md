@@ -1,6 +1,6 @@
 These curated lists are regularly updated:
 
-eBooks:
+##eBooks:
 /ebook/list/thisweek/us
 /ebook/list/popular/us
 /ebook/list/top/us?subject=Biography%20%26%20Autobiography
@@ -11,7 +11,7 @@ eBooks:
 /ebook/list/top/us?subject=Travel
 
 
-Audiobooks:
+##Audiobooks:
 /audiobook/list/thisweek/us
 /audiobook/list/top/us
 /audiobook/list/top/us?subject=Biography%20%26%20Autobiography
@@ -21,5 +21,6 @@ Audiobooks:
 
 
 To request the latest (non-curated) list of books for a given subject, use the 'latest' method:
+
 /ebook/list/latest/us?subject=Travel
 /audiobook/list/latest/us?subject=Fiction
